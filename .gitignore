@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.env
+apartments_rent_cairo_giza.csv
+clean_properties.csv
